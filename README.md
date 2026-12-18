@@ -145,7 +145,7 @@ The Kongsberg PX Universal D/T sensor is wirelessly deployed on the Bongo net fr
 R packages: `tidyverse`, `here`, `zoo`, `glue`, `lubridate`, `xml2`, `oce`, `conflicted`, `plotly`, `readxl`, `openxlsx`
 
 External data dependencies (not in this repo):
-- Bongo logsheet metadata: `all-nes-lter-bongologs-YYYYMMDD.csv` — compiled in `nes-lter-tow-meta-v3` repo. Extends the published [NES-LTER zooplankton tow metadata package](https://doi.org/10.6073/pasta/8ff3d6baebd5e10cf59c527da0081e4b) with cruises completed after that package's last update, needed here for processing the more recent TDR cruises. 
+- Bongo logsheet metadata: `all-nes-lter-bongologs-YYYYMMDD.csv` — compiled in `nes-lter-zooplankton-tow-meta-v3` repo. Extends the published [NES-LTER zooplankton tow metadata package](https://doi.org/10.6073/pasta/8ff3d6baebd5e10cf59c527da0081e4b) with cruises completed after that package's last update, needed here for processing the more recent TDR cruises. 
 - Event log data: `elog_zoop_tows_thruXXXX.csv` — compiled in `nes-lter-api-pulls` repo
 - NES-LTER REST API2: used in `03_tdr_offsets.R` to fetch shipboard CTD profiles
 
