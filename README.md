@@ -7,7 +7,7 @@ Three instrument types are covered:
 * SeaBird SBE19plus V2 CTD mounted on the Bongo wire for EN668 (summer 2021) and EN706 (summer 2023)
 * Kongsberg Simrad PX Universal depth/temperature sensor (SR15 receiver) deployed with the TDR starting with AE2426 (fall 2024)
 
-The processed outputs from this pipeline are published as a data package on the Environmental Data Initiative (EDI) repository: (knb-lter-nes.37.1)[https://doi.org/10.6073/pasta/ebd9e8702b9f2c7b1ef00129b2f3fd79] 
+The processed outputs from this pipeline are published as a data package on the Environmental Data Initiative (EDI) repository: [knb-lter-nes.37.1](https://doi.org/10.6073/pasta/ebd9e8702b9f2c7b1ef00129b2f3fd79) 
 
 This is an ongoing data package: data currently span 2018-2026, and the package will be updated as additional NES-LTER transect cruises are completed.
 
