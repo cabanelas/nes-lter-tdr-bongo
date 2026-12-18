@@ -155,11 +155,12 @@ Session info (R version and exact package versions used to generate the publishe
 
 ## Related packages and repositories
 
-- NES-LTER zooplankton abundance data package: [knb-lter-nes.25.2](https://doi.org/10.6073/pasta/15ef526d7e6c92ba551d31327625654c)
-- NES-LTER zooplankton sample inventory: [knb-lter-nes.24.2](https://doi.org/10.6073/pasta/8ff3d6baebd5e10cf59c527da0081e4b)
+- NES-LTER zooplankton abundance data package: [knb-lter-nes.25.2](https://doi.org/10.6073/pasta/15ef526d7e6c92ba551d31327625654c) and [repo](https://github.com/cabanelas/nes_lter_zooplankton_abundance_v2)
+- NES-LTER zooplankton sample inventory: [knb-lter-nes.24.2](https://doi.org/10.6073/pasta/8ff3d6baebd5e10cf59c527da0081e4b) and [repo](https://github.com/cabanelas/nes_lter_zooplankton_inventory_v2)
 - NES-LTER event logs: [knb-lter-nes.20.2](https://doi.org/10.6073/pasta/0cde75ba26923d87e107a1c440613209)
-- Bongo logsheet metadata: [nes-lter-tow-meta-v3](https://github.com/cabanelas/nes-lter-tow-meta-v3)
+- Bongo logsheet metadata: [nes-lter-zooplankton-tow-meta-v3](https://github.com/cabanelas/nes-lter-zooplankton-tow-meta-v3)
 - Event log data: [nes-lter-api-pulls](https://github.com/cabanelas/nes-lter-api-pulls)
+- NES-LTER MVCO zooplankton abundance: [nes-lter-zooplankton-abundance-mvco-v1](https://github.com/cabanelas/nes-lter-zooplankton-abundance-mvco-v1)
 
 ---
 
